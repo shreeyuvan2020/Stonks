@@ -1,0 +1,13 @@
+[package]
+name = "guessing_game"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+color-eyre = "0.6.3"
+crossterm = "0.28.1"
+ratatui = "0.29.0"
+tokio = "1.48.0"
+tokio-test = "0.4.4"
+tui-textarea = "0.7.0"
+yahoo_finance_api = "4.1.0"
